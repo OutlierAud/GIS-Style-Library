@@ -1,0 +1,8 @@
+.DS_Store
+/trial_and_error/
+*-wal
+*-shm
+*-journal
+*.qgs~
+*.qgz~
+/watercolour/basemaps/qgis_style_hub/SUBMISSION.md
