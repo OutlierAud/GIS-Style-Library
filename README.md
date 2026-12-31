@@ -3,7 +3,7 @@
 ## Get started
 A growing collection of reusable cartographic styles, textures and editable GIS projects by OutlierAud.  
 
-- Download the [repository as a ZIP](https://github.com/OutlierAud/GIS-Style-Library/archive/refs/heads/main.zip) and extract it. All collections are in this download. For specific collections, open the collection folder follow its guides.
+- Download the [repository as a ZIP](https://github.com/OutlierAud/GIS-Style-Library/archive/refs/heads/main.zip) and extract it. All collections are included in this download. 
 
 - Separate ZIP files for individual collections are linked below. For the full list, visit [GIS Style Library Downloads](https://github.com/OutlierAud/GIS-Style-Library-Downloads/).
 
