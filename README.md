@@ -4,6 +4,16 @@ A growing collection of reusable cartographic styles, textures and editable GIS 
 
 ## Collections
 
+### Continuum
+
+![Two maps of Aso Caldera made with Continuum](continuum/aso_caldera/Continuum_AsoCaldera.jpg)
+
+A Kusama-inspired GIS style library for mapping terrain with organic dots, contour ribbons and mesh. The collection includes reusable QGIS styles and presets, two editable Aso Caldera projects and a script to check the maps against their terrain data.
+
+- [Continuum collection](continuum/README.md)
+- [Version 1 · Outer mesh](continuum/README-v1.md)
+- [Version 2 · Mapped slopes](continuum/README-v2.md)
+
 ### Watercolour
 
 ![Watercolour cartography example exported from QGIS](watercolour/watercolourmap/pacific_qgis_watercolour.png)
