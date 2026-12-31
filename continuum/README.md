@@ -11,7 +11,7 @@
 
 ## CONCEPT
 
-How would the world look if we brought Yayoi Kusama’s signature use of pattern and repetition into cartography? Continuum is a GIS style library that expresses geographical information through increasingly dense, repetitive patterns. I experimented with having the patterns gradually transition from recognisable topography into overwhelming abstraction, without a distinct boundary between the two. As the patterns accumulate, the landscape becomes an intricate artwork. The geographical information remains embedded within it, but interpreting it becomes less immediate.
+How would the world look if we brought Yayoi Kusama’s signature use of pattern and repetition into cartography? Continuum is a GIS style library that tries to illustrate that by expressing geographical information through increasingly dense, repetitive patterns. I experimented with having the patterns gradually transition from recognisable topography into overwhelming abstraction, without a distinct boundary between the two. As the patterns accumulate, the landscape becomes an intricate artwork. The geographical information remains embedded within it, but interpreting it becomes less immediate.
 
 The idea combines the literary imagination of Jorge Luis Borges’s [On Exactitude in Science](https://en.wikipedia.org/wiki/On_Exactitude_in_Science) with the visual language of Yayoi Kusama. Borges imagined a map so detailed it was as big as the land it showed. Kusama’s *Infinity Nets* repeat the same shapes in patterns that seem to stretch into infinity, while her pumpkin works show how changes in the size, spacing, density and arrangement of repeated elements can create gradation. [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama)
 
