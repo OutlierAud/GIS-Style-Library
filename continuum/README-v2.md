@@ -2,6 +2,18 @@
 
 Open the [Aso Caldera QGZ](aso_caldera/continuum_aso_caldera_mapped_slopes_v2.qgz) in QGIS 4.4 to see the finished layers together. Keep the Continuum folder intact so the project can find its data and assets.
 
+**Contents**
+
+- [Read the map](#read-the-map)
+- [Layers in the Aso project](#layers-in-the-aso-project)
+- [Use the styles on your own map](#use-the-styles-on-your-own-map)
+- [Reproduce the terrain encoding](#reproduce-the-terrain-encoding)
+  - [Build a mask from your data](#build-a-mask-from-your-data)
+  - [Apply the ruggedness treatment](#apply-the-ruggedness-treatment)
+  - [Finish the ribbons](#finish-the-ribbons)
+
+The menu instructions are for QGIS 4.4 on macOS.
+
 ## Read the map
 
 Larger dots show higher elevation. The ribbons follow contours at 200 m intervals inside the rim and 100 m on the outer slopes. Yellow or ochre dots and a contrasting fill mark rugged terrain on both sides of the rim.
