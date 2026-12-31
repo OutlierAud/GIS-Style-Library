@@ -3,8 +3,6 @@
 ## Get started
 A growing collection of reusable cartographic styles, textures and editable GIS projects by OutlierAud.  
 
-- The original materials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE.md](LICENSE.md) for attribution and third-party material terms.
-
 - Download the [repository as a ZIP](https://github.com/OutlierAud/GIS-Style-Library/archive/refs/heads/main.zip) and extract it. All collections are in this download. For specific collections, open the collection folder follow its guides.
 
 - Separate ZIP files for individual collections are linked below. For the full list, visit [GIS Style Library Downloads](https://github.com/OutlierAud/GIS-Style-Library-Downloads/).
